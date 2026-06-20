@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 72" role="img" aria-label="Bitcoin">
+  <circle cx="40" cy="36" r="21" fill="none" stroke="#f06445" stroke-width="5"/>
+  <path d="M34 22v28m7-26v28" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 27h12c8 0 8 10 0 10H32m0 0h14c8 0 8 11 0 11H32" fill="none" stroke="#f06445" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 64h40m13 0h22" stroke="#f06445" stroke-width="4" stroke-linecap="round"/>
+</svg>

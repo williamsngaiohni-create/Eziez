@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Vito de profil">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.s{fill:#f7efe4}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <path class="w n" stroke-width="4" d="M18 62h9l9-20h45c10 0 18 8 20 20h5v15H18z"/>
+  <path class="f n" stroke-width="4" d="M39 47h16v15H32zm20 0h16v15H59zm20 2h8l8 13H79z"/>
+  <path class="x g" d="M42 70h38m-29-8 9 8 9-8m-17 0 8 8 8-8"/>
+  <circle class="w n" stroke-width="4" cx="36" cy="78" r="8"/><circle class="w n" stroke-width="4" cx="88" cy="78" r="8"/>
+  <path class="x t" d="M31 94h27m29 0h7"/><path class="x c" d="M23 98h-7m83 0h-7"/><path class="x t" d="M60 99l7 7-7 7-7-7z"/>
+</svg>

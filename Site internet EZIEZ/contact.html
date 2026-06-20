@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Lolyma Courses</title>
+  <meta name="description" content="Contactez Lolyma Courses pour un transport, une course, un colis ou un renseignement en Nouvelle-Calédonie.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="accueil.html"><img class="brand-logo" src="assets/logo-eziez-transport.svg" alt="EZIEZ Transport"></a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button>
+    <nav class="site-nav" data-nav>
+      <a href="accueil.html">Accueil</a>
+      <a href="services.html">Services</a>
+      <a href="reservation.html">Réservation</a>
+      <a href="suivi.html">Suivi</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="header-cta" href="reservation.html">Réserver</a>
+  </header>
+
+  <main>
+    <section class="page-hero compact">
+      <div class="reveal">
+        <h1>Contactez Lolyma Courses</h1>
+        <p>Besoin d’un transport, d’une course ou d’un renseignement ? Contactez Lolyma Courses directement. Nous vous répondrons rapidement pour organiser votre demande.</p>
+      </div>
+    </section>
+
+    <section class="section contact-layout">
+      <div class="contact-cards reveal">
+        <a class="contact-card" href="tel:+687838289">
+          <strong>Appeler maintenant</strong>
+          <span>Bernard : +687 83 82 89</span>
+        </a>
+        <a class="contact-card" href="https://wa.me/687838289" target="_blank" rel="noopener">
+          <strong>WhatsApp</strong>
+          <span>Envoyer un message à Bernard</span>
+        </a>
+        <a class="contact-card" href="https://www.facebook.com/profile.php?id=61554514326343&locale=fr_FR" target="_blank" rel="noopener">
+          <img class="contact-icon" src="assets/icons/facebook.svg" alt="" aria-hidden="true">
+          <strong>Voir la page Facebook</strong>
+          <span>Lolyma Courses</span>
+        </a>
+        <a class="contact-card" href="reservation.html">
+          <strong>Réserver une course</strong>
+          <span>Faire une demande</span>
+        </a>
+      </div>
+
+      <form class="smart-form reveal" data-form-type="contact">
+        <h2>Message rapide</h2>
+        <label>Nom
+          <input name="Nom" type="text" autocomplete="name" required>
+        </label>
+        <label>Téléphone
+          <input name="Téléphone" type="tel" autocomplete="tel" required>
+        </label>
+        <label>Message
+          <textarea name="Message" rows="6" required></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Envoyer le message</button>
+        <div class="form-result" data-form-result hidden></div>
+      </form>
+    </section>
+
+    <section class="section zone-strip reveal">
+      <h2>Zone desservie</h2>
+      <p>Nouvelle-Calédonie. Pour les trajets, courses et colis, contactez Lolyma Courses afin de vérifier les disponibilités et les modalités.</p>
+      <div class="hero-actions">
+        <a class="btn btn-secondary" href="tel:+687838289">Appeler Bernard</a>
+        <a class="btn btn-outline" href="reservation.html">Réserver une course</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a class="footer-brand" href="accueil.html"><img class="footer-logo" src="assets/logo-eziez-transport.svg" alt="EZIEZ Transport"></a><p>Transport privé, courses et colis en Nouvelle-Calédonie.</p></div>
+    <div><h2>Contact</h2><a href="tel:+687838289">Bernard : +687 83 82 89</a><a class="icon-link" href="https://www.facebook.com/profile.php?id=61554514326343&locale=fr_FR" target="_blank" rel="noopener"><img src="assets/icons/facebook.svg" alt="">Facebook</a></div>
+    <div><h2>Liens rapides</h2><a href="accueil.html">Accueil</a><a href="services.html">Services</a><a href="reservation.html">Réservation</a><a href="suivi.html">Suivi</a></div>
+    <div><h2>Paiements</h2><ul class="footer-payment-list"><li>DEBLOCK</li><li>Espèces</li><li>Chèque</li><li>Cryptomonnaie</li></ul><small>Zone desservie : Nouvelle-Calédonie</small></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

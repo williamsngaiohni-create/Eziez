@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 72" role="img" aria-label="Ethereum">
+  <path d="M44 12 24 41l20 11 20-11z" fill="none" stroke="#061b3a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M24 46 44 64l20-18-20 10z" fill="none" stroke="#10bfd0" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M22 68h40m13 0h22" stroke="#f06445" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Transfert hotel">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <path class="x t" d="M17 78V47m0 0-6 11m6-11 6 11m86 20V47m0 0-6 11m6-11 6 11"/><path class="w n" stroke-width="4" d="M35 31h50v45H35z"/><path class="x n" d="M31 31h58M45 31V21h30v10"/>
+  <path class="f" d="M44 42h10v10H44zm22 0h10v10H66zm-22 17h10v10H44zm22 0h10v10H66z"/><path class="x g" d="M60 18l7 7-7 7-7-7z"/>
+  <path class="w n" stroke-width="4" d="M25 78h8l7-15h36l12 15h6v13H25z"/><path class="f n" stroke-width="4" d="M42 67h14v11H38zm18 0h14l8 11H60z"/>
+  <circle class="w n" stroke-width="4" cx="41" cy="91" r="7"/><circle class="w n" stroke-width="4" cx="82" cy="91" r="7"/><path class="x t" d="M60 101l6 6-6 6-6-6z"/>
+</svg>

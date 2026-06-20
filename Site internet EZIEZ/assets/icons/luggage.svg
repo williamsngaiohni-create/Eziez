@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Bagages">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <path class="x t" d="M47 25v-8h26v8"/><rect class="d n" x="31" y="25" width="58" height="66" rx="5" stroke-width="4"/><path class="x w" d="M43 25v66m34-66v66"/>
+  <path class="x g" d="M60 45l16 16-16 16-16-16zm0 10 6 6-6 6-6-6z"/><path class="x t" d="M20 57h8m-12 12h12m64-12h8m-8 12h12"/><circle class="d" cx="43" cy="97" r="5"/><circle class="d" cx="77" cy="97" r="5"/><path class="x t" d="M60 103l6 6-6 6-6-6z"/><path class="x c" d="M29 105h-8m78 0h-8"/>
+</svg>

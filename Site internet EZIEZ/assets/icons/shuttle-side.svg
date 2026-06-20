@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Navette passagers">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <path class="w n" stroke-width="4" d="M18 65h8l9-25h49c11 0 19 10 20 25h3v15H18z"/>
+  <path class="f n" stroke-width="4" d="M39 47h14v17H36zm18 0h14v17H57zm18 0h15l7 17H75z"/>
+  <path class="x g" d="M38 72h47m-37-9 9 9 9-9m-2 0 9 9 9-9"/>
+  <circle class="w n" stroke-width="4" cx="38" cy="81" r="8"/><circle class="w n" stroke-width="4" cx="90" cy="81" r="8"/>
+  <path class="x t" d="M39 96h42"/><path class="x c" d="M27 100h-7m80 0h-7"/><path class="x t" d="M60 101l7 7-7 7-7-7z"/>
+</svg>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Suivi de réservation | Lolyma Courses</title>
+  <meta name="description" content="Suivez l’état de votre réservation Lolyma Courses avec votre numéro de réservation et votre téléphone.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="app-native.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="accueil.html"><img class="brand-logo" src="assets/logo-eziez-transport.svg" alt="EZIEZ Transport"></a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button>
+    <nav class="site-nav" data-nav>
+      <a href="accueil.html">Accueil</a>
+      <a href="services.html">Services</a>
+      <a href="reservation.html">Réservation</a>
+      <a href="suivi.html" aria-current="page">Suivi</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta" href="reservation.html">Réserver</a>
+  </header>
+
+  <main>
+    <section class="page-hero compact">
+      <div class="reveal">
+        <h1>Suivre ma réservation</h1>
+        <p>Entrez votre numéro de réservation et votre téléphone pour consulter l’état de votre demande.</p>
+      </div>
+    </section>
+
+    <section class="section form-layout">
+      <form class="smart-form reveal" data-tracking-form>
+        <label>Numéro de réservation
+          <input name="reference" type="text" placeholder="Ex : LC-123456" required>
+        </label>
+        <label>Numéro de téléphone
+          <input name="phone" type="tel" placeholder="+687 83 82 89" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Voir ma réservation</button>
+      </form>
+      <aside class="side-info reveal" data-tracking-result>
+        <h2>Résultat</h2>
+        <p>Votre réservation apparaîtra ici après recherche.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a class="footer-brand" href="accueil.html"><img class="footer-logo" src="assets/logo-eziez-transport.svg" alt="EZIEZ Transport"></a><p>Transport privé, courses et colis en Nouvelle-Calédonie.</p></div>
+    <div><h2>Contact</h2><a href="tel:+687838289">Bernard : +687 83 82 89</a><a class="icon-link" href="https://www.facebook.com/profile.php?id=61554514326343&locale=fr_FR" target="_blank" rel="noopener"><img src="assets/icons/facebook.svg" alt="">Facebook</a></div>
+    <div><h2>Liens rapides</h2><a href="accueil.html">Accueil</a><a href="services.html">Services</a><a href="reservation.html">Réservation</a><a href="contact.html">Contact</a></div>
+    <div><h2>Paiements</h2><ul class="footer-payment-list"><li>DEBLOCK</li><li>Espèces</li><li>Chèque</li><li>Cryptomonnaie</li></ul><small>Zone desservie : Nouvelle-Calédonie</small></div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="app-native.js"></script>
+</body>
+</html>

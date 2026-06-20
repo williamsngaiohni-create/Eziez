@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Localisation">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <path class="f" d="M60 15c17 0 30 13 30 30 0 22-30 54-30 54S30 67 30 45c0-17 13-30 30-30z"/><path class="x n" d="M60 15c17 0 30 13 30 30 0 22-30 54-30 54S30 67 30 45c0-17 13-30 30-30z"/><circle class="w" cx="60" cy="45" r="16"/><path class="x n" d="M60 36l9 9-9 9-9-9z"/>
+  <path class="x g" d="M25 65l-8 15m78-15 8 15m-85-6 8 6-8 6m84-12-8 6 8 6"/><path class="x c" d="M59 8v-5m0 104v-5"/><path class="x n" d="M35 96c15 8 35 8 50 0"/>
+</svg>

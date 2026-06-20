@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Route locale">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <path class="x t" d="M25 45 47 28l15 16 12-9 19 20m-5 1V35m0 0-6 9m6-9 6 9"/>
+  <path class="d" d="M23 96c8-22 27-41 50-50 9-4 17 7 9 13-14 10-27 21-37 37z"/><path class="w" d="M40 91c5-13 17-25 31-33"/><path class="x w" d="M49 78h8M32 95h8"/>
+  <path class="x g" d="M68 67c8 3 16 8 24 15"/><path class="x t" d="M20 104h26m24 0h25"/><path class="x c" d="M32 111h-7m72 0h-7"/><path class="x t" d="M59 104l7 7-7 7-7-7z"/>
+</svg>

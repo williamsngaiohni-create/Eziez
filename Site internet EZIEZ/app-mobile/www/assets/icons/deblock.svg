@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 180" role="img" aria-label="deblock">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="4" flood-color="#000000" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path fill="#ffffff" d="M37 58 81 17l83 11-20 125-53 35-82-11 19-106z"/>
+    <path fill="#000000" d="M52 69 83 39l30 4-9 59 36 5 13-70 42 6-17 95-42 27-92-12z"/>
+    <path fill="#ffffff" d="M84 56 121 61l-10 68-38-5z"/>
+  </g>
+  <text x="205" y="116" fill="#000000" font-family="Arial Black, Montserrat, Arial, sans-serif" font-size="78" font-weight="900" letter-spacing="-4">deblock</text>
+</svg>

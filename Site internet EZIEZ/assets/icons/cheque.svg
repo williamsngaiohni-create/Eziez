@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 72" role="img" aria-label="Chèque">
+  <rect x="8" y="12" width="80" height="48" rx="4" fill="none" stroke="#061b3a" stroke-width="5"/>
+  <path d="M20 26h45M20 39h34" stroke="#08a9be" stroke-width="4" stroke-linecap="round"/>
+  <path d="M72 48c8-12 15-14 25-21" stroke="#f06445" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="m84 25 10 10" stroke="#c99455" stroke-width="4" stroke-linecap="round"/>
+  <path d="M18 60h32m34 0h18" stroke="#f06445" stroke-width="4" stroke-linecap="round"/>
+</svg>

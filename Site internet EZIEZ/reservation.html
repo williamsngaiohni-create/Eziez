@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Réservation | Lolyma Courses</title>
+  <meta name="description" content="Envoyez une demande de réservation à Lolyma Courses pour un transport privé, une course ou un colis en Nouvelle-Calédonie.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="accueil.html"><img class="brand-logo" src="assets/logo-eziez-transport.svg" alt="EZIEZ Transport"></a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button>
+    <nav class="site-nav" data-nav>
+      <a href="accueil.html">Accueil</a>
+      <a href="services.html">Services</a>
+      <a href="reservation.html" aria-current="page">Réservation</a>
+      <a href="suivi.html">Suivi</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta" href="tel:+687838289">Appeler</a>
+  </header>
+
+  <main>
+    <section class="page-hero form-hero">
+      <div class="reveal">
+        <h1>Demande de réservation</h1>
+        <p>Votre demande de réservation sera étudiée rapidement. La course sera confirmée directement avec le transporteur.</p>
+      </div>
+    </section>
+
+    <section class="section form-layout">
+      <form class="smart-form reveal" data-form-type="reservation">
+        <div class="form-grid">
+          <label>Nom et prénom
+            <input name="Nom et prénom" type="text" autocomplete="name" required>
+          </label>
+          <label>Numéro de téléphone
+            <input name="Téléphone" type="tel" autocomplete="tel" required>
+          </label>
+          <label>Email, si possible
+            <input name="Email" type="email" autocomplete="email">
+          </label>
+          <label>Date souhaitée
+            <input name="Date souhaitée" type="date" required>
+          </label>
+          <label>Heure souhaitée
+            <input name="Heure souhaitée" type="time" required>
+          </label>
+          <label>Lieu de départ
+            <input name="Lieu de départ" type="text" required>
+          </label>
+          <label>Destination
+            <input name="Destination" type="text" required>
+          </label>
+          <label>Type de demande
+            <select name="Type de demande" required>
+              <option value="">Choisir</option>
+              <option>Transport de personne</option>
+              <option>Transport de colis</option>
+              <option>Course privée</option>
+              <option>Autre demande</option>
+            </select>
+          </label>
+          <label>Mode de paiement souhaité
+            <select name="Mode de paiement souhaité" required>
+              <option value="">Choisir</option>
+              <option>DEBLOCK</option>
+              <option>Espèces</option>
+              <option>Chèque</option>
+              <option>Cryptomonnaie</option>
+            </select>
+          </label>
+          <label>Nombre de personnes
+            <input name="Nombre de personnes" type="number" min="1" inputmode="numeric" placeholder="Ex : 2">
+          </label>
+          <label class="full">Message complémentaire
+            <textarea name="Message complémentaire" rows="5" placeholder="Précisez votre besoin, le nombre de personnes, la taille du colis ou toute information utile."></textarea>
+          </label>
+        </div>
+        <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+        <p class="form-note">Ce formulaire envoie une demande. Il ne valide pas automatiquement la course.</p>
+        <div class="form-result" data-form-result hidden></div>
+      </form>
+
+      <div class="side-stack">
+        <aside class="payment-card reveal">
+          <h2>Moyens de paiement</h2>
+          <ul class="payment-simple-list">
+            <li>DEBLOCK</li>
+            <li>Espèces</li>
+            <li>Chèque</li>
+            <li>Cryptomonnaie</li>
+          </ul>
+        </aside>
+
+        <aside class="side-info reveal">
+          <h2>Comment ça marche ?</h2>
+          <ol>
+            <li>Vous envoyez votre demande.</li>
+            <li>Bernard vérifie les disponibilités.</li>
+            <li>La course est confirmée directement avec vous.</li>
+          </ol>
+          <a class="btn btn-secondary" href="https://wa.me/687838289" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="text-link" href="tel:+687838289">Appeler Bernard maintenant</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a class="footer-brand" href="accueil.html"><img class="footer-logo" src="assets/logo-eziez-transport.svg" alt="EZIEZ Transport"></a><p>Transport privé, courses et colis en Nouvelle-Calédonie.</p></div>
+    <div><h2>Contact</h2><a href="tel:+687838289">Bernard : +687 83 82 89</a><a class="icon-link" href="https://www.facebook.com/profile.php?id=61554514326343&locale=fr_FR" target="_blank" rel="noopener"><img src="assets/icons/facebook.svg" alt="">Facebook</a></div>
+    <div><h2>Liens rapides</h2><a href="accueil.html">Accueil</a><a href="services.html">Services</a><a href="suivi.html">Suivi</a><a href="contact.html">Contact</a></div>
+    <div><h2>Paiements</h2><ul class="footer-payment-list"><li>DEBLOCK</li><li>Espèces</li><li>Chèque</li><li>Cryptomonnaie</li></ul><small>Zone desservie : Nouvelle-Calédonie</small></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

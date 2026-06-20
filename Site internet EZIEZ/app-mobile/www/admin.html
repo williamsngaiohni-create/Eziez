@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Admin | Lolyma Courses</title>
+  <meta name="description" content="Administration locale des réservations Lolyma Courses.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="app-native.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html"><img class="brand-logo" src="assets/logo-eziez-transport.svg" alt="EZIEZ Transport"></a>
+    <nav class="site-nav">
+      <a href="accueil.html">Site public</a>
+      <a href="admin.html" aria-current="page">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero compact">
+      <div class="reveal">
+        <h1>Gestion des réservations</h1>
+        <p>Prototype local d’administration. Pour une mise en ligne réelle, cette partie devra être sécurisée avec Supabase ou Firebase.</p>
+      </div>
+    </section>
+
+    <section class="section admin-shell" data-admin-app>
+      <form class="smart-form admin-login" data-admin-login>
+        <h2>Connexion admin</h2>
+        <label>Code admin
+          <input name="password" type="password" placeholder="Code provisoire : 838289" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Se connecter</button>
+      </form>
+
+      <div class="admin-panel" data-admin-panel hidden>
+        <div class="admin-toolbar">
+          <input data-admin-search type="search" placeholder="Rechercher nom, téléphone ou référence">
+          <select data-admin-status>
+            <option value="">Tous les statuts</option>
+            <option>En attente</option>
+            <option>Confirmée</option>
+            <option>Refusée</option>
+            <option>Modifiée</option>
+            <option>Terminée</option>
+            <option>Annulée</option>
+          </select>
+        </div>
+        <div class="admin-stats" data-admin-stats></div>
+        <div class="admin-list" data-admin-list></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="app-native.js"></script>
+</body>
+</html>

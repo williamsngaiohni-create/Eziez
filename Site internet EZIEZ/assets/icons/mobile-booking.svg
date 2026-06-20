@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Reservation mobile">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <rect class="w n" x="36" y="16" width="42" height="76" rx="6" stroke-width="4"/><path class="x n" d="M51 23h12"/>
+  <path class="f" d="M57 39c10 0 18 8 18 18 0 13-18 30-18 30S39 70 39 57c0-10 8-18 18-18z"/><path class="w n" stroke-width="4" d="M57 53l7 7-7 7-7-7z"/>
+  <path class="w n" stroke-width="4" d="M72 69c10 8 16 17 15 23-1 8-12 7-20-4"/><path class="x g" d="M76 76l10 10m-5-14 10 10"/><path class="x t" d="M19 50h9m-12 11h12"/><path class="x c" d="M88 45h8m-8 12h12"/><path class="x t" d="M56 101l6 6-6 6-6-6z"/>
+</svg>

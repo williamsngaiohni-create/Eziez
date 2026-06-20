@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Mercedes Vito de face">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.s{fill:#f7efe4}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <path class="x t" d="M60 11v18m-8-8 8 8 8-8"/><path class="x g" d="M45 13v1m0 8v1m30-10v1m0 8v1"/>
+  <path class="w n" stroke-width="4" d="M30 42c2-11 8-18 17-18h26c9 0 15 7 17 18l4 29c1 8-4 14-12 14H38c-8 0-13-6-12-14z"/>
+  <path class="f n" stroke-width="4" d="M42 31h36c4 0 8 4 9 12H33c1-8 5-12 9-12z"/>
+  <path class="d" d="M33 56h54v13H33z"/><circle class="w" cx="60" cy="62" r="9"/><path class="x n" d="M60 53v18m-8-9h16"/><path class="x n" d="M38 53h-13m57 0h13"/>
+  <path class="x t" d="M36 47h12m24 0h12"/><path class="x g" d="M41 74h38m-27-8 8 8 8-8"/><path class="x c" d="M45 93h-10m50 0H75"/><path class="x t" d="M53 99h14m-7-7 7 7-7 7-7-7z"/>
+</svg>

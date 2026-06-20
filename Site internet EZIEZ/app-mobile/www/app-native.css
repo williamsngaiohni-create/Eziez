@@ -1,0 +1,107 @@
+/* ==========================================================================
+   app-native.css — Ajustements spécifiques à l'application mobile (Capacitor)
+   Gère les zones de sécurité iOS (encoche, barre d'accueil), le confort tactile
+   et la suppression de la surbrillance bleue au tap.
+   N'altère pas le site web original.
+   ========================================================================== */
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+/* Empêche le rebond élastique horizontal et le surlignage de sélection natif */
+html,
+body {
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* L'en-tête collant doit descendre sous l'encoche / la barre d'état iOS */
+.site-header {
+  padding-top: calc(18px + var(--safe-top));
+}
+
+/* La page d'accès (gate) commence aussi sous la barre d'état */
+.gate-main {
+  padding-top: var(--safe-top);
+}
+
+/* Le pied de page respecte la barre d'accueil iOS */
+.site-footer {
+  padding-bottom: calc(24px + var(--safe-bottom));
+}
+
+/* Marges latérales en mode paysage sur appareils à encoche */
+.site-header,
+.site-footer {
+  padding-left: max(var(--safe-left), clamp(18px, 4vw, 56px));
+  padding-right: max(var(--safe-right), clamp(18px, 4vw, 56px));
+}
+
+/* Cibles tactiles confortables (>= 44px recommandé par Apple) */
+.btn,
+.site-nav a,
+a.header-cta,
+button {
+  touch-action: manipulation;
+}
+
+/* Désactive la sélection de texte sur les éléments d'interface (pas le contenu) */
+.site-header,
+.site-nav,
+.site-footer,
+.btn {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Barre flottante de contact rapide (injectée par app-native.js) */
+.app-quickbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  display: flex;
+  gap: 10px;
+  padding: 10px max(var(--safe-left), 14px)
+    calc(10px + var(--safe-bottom)) max(var(--safe-right), 14px);
+  background: rgba(6, 27, 58, 0.92);
+  backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.app-quickbar a {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 46px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  color: #fff;
+}
+
+.app-quickbar .qb-call {
+  background: linear-gradient(135deg, var(--lagoon), var(--turquoise));
+}
+
+.app-quickbar .qb-whatsapp {
+  background: linear-gradient(135deg, #1faf54, #25d366);
+}
+
+.app-quickbar .qb-book {
+  background: linear-gradient(135deg, var(--sun), #b98141);
+}
+
+/* Espace pour que le contenu ne soit pas masqué par la barre flottante */
+body.has-quickbar .site-footer {
+  margin-bottom: calc(66px + var(--safe-bottom));
+}

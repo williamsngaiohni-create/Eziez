@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Livraison colis">
+  <defs><style>.n{stroke:#061b3a}.t{stroke:#08a9be}.g{stroke:#c99455}.c{stroke:#f06445}.f{fill:#08a9be}.d{fill:#061b3a}.w{fill:#fff}.s{fill:#f3d3aa}.x{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:4}</style></defs>
+  <path class="s n" stroke-width="4" d="M32 40 60 27l28 13v40L60 94 32 80z"/><path class="x n" d="M32 40 60 54l28-14M60 54v40"/><path class="x w" d="M48 34 76 47v15l-10-5-9 10V54L29 41"/>
+  <path class="x t" d="M17 55h14M12 66h19M18 77h13"/><path class="x g" d="M74 62l8 8-8 8-8-8z"/><path class="x c" d="M43 86l-5 8m12-4-5 8"/><path class="x t" d="M60 101l6 6-6 6-6-6z"/>
+</svg>
